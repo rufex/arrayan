@@ -1,0 +1,10 @@
+{
+  "id": "arrayan",
+  "name": "Arrayan",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Overview of all highlights in a file",
+  "author": "Rufex",
+  "authorUrl": "https://github.com/rufex",
+  "isDesktopOnly": false
+}
